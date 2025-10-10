@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background:url(https://t4.ftcdn.net/jpg/03/11/72/63/360_F_311726370_WUopUflJYzZWTiIPdnP2yZ3xGaNABHZY.jpg);
+            background-color:black;
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            height:100vh;
+        }
+        .earth{
+            height:100px;
+            width:100px;
+            border-radius:50%;
+            background-color:lightblue;
+            margin:80px;
+            position:absolute;
+            /* https://smoothshadows.com/#djEsMSw2LDAuNjIsMzk4LDMyLDAsIzRiZTdkNCwjYzljOWM5LCNmZmZmZmYsMg%3D%3D */
+box-shadow: 0px 1px 11px rgba(75, 231, 212, 0.10),
+  0px 4px 44px rgba(75, 231, 212, 0.21),
+  0px 8px 100px rgba(75, 231, 212, 0.31),
+  0px 14px 177px rgba(75, 231, 212, 0.41),
+  0px 22px 276px rgba(75, 231, 212, 0.52),
+  0px 32px 398px rgba(75, 231, 212, 0.62);
+
+        }
+        .moon{
+            height:50px;
+            width:50px;
+            background-color:grey;  
+            border-radius:50%;
+            position:absolute;
+            top:50%;
+            transform:translateY(-50%);
+            /* https://smoothshadows.com/#djEsMiw2LDAuNzYsMzk4LDMyLDAsIzg0OGI4YiwjYzljOWM5LCNmZmZmZmYsMg%3D%3D */
+box-shadow: 0px 1px 11px rgba(132, 139, 139, 0.76),
+  0px 4px 44px rgba(132, 139, 139, 0.63),
+  0px 8px 100px rgba(132, 139, 139, 0.51),
+  0px 14px 177px rgba(132, 139, 139, 0.38),
+  0px 22px 276px rgba(132, 139, 139, 0.25),
+  0px 32px 398px rgba(132, 139, 139, 0.13);
+
+        }
+        .moon-orbit{
+            width:500px;
+            height:300px;
+            animation-name:revolve;
+            animation: revolve 10s linear infinite;
+        }
+        @keyframes revolve{
+            from{
+                transform:rotate(0deg);
+            }
+            to{
+                transform:rotate(360deg);
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="earth"></div>"
+    <div class="moon-orbit">
+        <div class="moon"></div>
+    </div>
+</body>
+</html>
